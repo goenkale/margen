@@ -23,3 +23,7 @@ Cada proyecto se paga antes de invertir y su coste se indexa al IPC del cierre a
 
 El juego es estático y no necesita compilarse. Abre `dist/index.html` con sus recursos en la misma carpeta o sirve `dist` desde un servidor web estático. Usa `node pruebas.cjs` para verificar las series, los pesos, el planificador, las comparaciones de rentabilidad, la generación por semilla y las condiciones de victoria.
 
+
+## GitHub Pages
+
+[Abre Margen](https://goenkale.github.io/margen/). Pages publica automáticamente desde `main` y la carpeta raíz. El punto de entrada usa los recursos originales de `dist/`; `.nojekyll` permite servirlos directamente. El workflow de GitHub Actions comprueba el motor con `node pruebas.cjs`.
